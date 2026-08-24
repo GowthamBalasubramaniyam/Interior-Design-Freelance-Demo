@@ -32,7 +32,7 @@ export default function Hero({ onConsult }: HeroProps) {
             that feel like <span className="italic text-gold-400">you.</span>
           </h1>
           <p className="mt-6 text-ivory-100/70 text-base sm:text-lg max-w-xl leading-relaxed animate-fade-up" style={{ animationDelay: '0.15s' }}>
-            Thoughtfully designed interiors. Beautifully executed. From concept to completion, AG Interior creates
+            Thoughtfully designed interiors. Beautifully executed. From concept to completion, Fine Oak Interior creates
             functional, elegant and personalized spaces for modern living.
           </p>
 

@@ -90,7 +90,7 @@ export default function Contact({ onConsult }: ContactProps) {
           {/* Map */}
           <div className="relative aspect-[4/3] lg:aspect-auto lg:min-h-[460px] overflow-hidden bg-ink-900">
             <iframe
-              title="AG Interior location map"
+              title="Fine Oak location map"
               src={`https://www.google.com/maps?q=${mapsQuery}&output=embed`}
               className="absolute inset-0 w-full h-full grayscale contrast-[1.1]"
               loading="lazy"

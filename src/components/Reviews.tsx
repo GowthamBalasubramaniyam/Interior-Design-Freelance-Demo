@@ -41,8 +41,8 @@ export default function Reviews() {
               ))}
             </div>
             <div>
-              <p className="font-display text-2xl text-ink-950 font-medium">4.9 / 5</p>
-              <p className="text-stone-600 text-[12px]">Based on 61 Google Reviews</p>
+              <p className="font-display text-2xl text-ink-950 font-medium">4.4 / 5</p>
+              <p className="text-stone-600 text-[12px]">Based on 10+ Google Reviews</p>
             </div>
           </div>
         </div>

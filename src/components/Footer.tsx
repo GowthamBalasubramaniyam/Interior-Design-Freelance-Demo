@@ -16,7 +16,7 @@ export default function Footer({ onConsult }: FooterProps) {
         <div className="grid md:grid-cols-3 gap-10">
           <div>
             <span className="font-display text-2xl font-semibold text-ivory-50">
-              AG<span className="text-gold-400">.</span> Interior
+              Fine Oak<span className="text-gold-400">.</span> Interior
             </span>
             <p className="text-ivory-100/50 text-[14px] mt-4 max-w-xs leading-relaxed">
               Thoughtfully designed interiors. Beautifully executed. Chennai, Tamil Nadu.
@@ -59,7 +59,7 @@ export default function Footer({ onConsult }: FooterProps) {
         </div>
 
         <div className="mt-14 pt-6 border-t border-ivory-200/10 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-ivory-100/40 text-[12px]">© {year} AG Interior. All rights reserved.</p>
+          <p className="text-ivory-100/40 text-[12px]">© {year} Fine Oak. All rights reserved.</p>
           <p className="text-ivory-100/40 text-[12px]">Interior Designer in Thoraipakkam, Chennai</p>
         </div>
       </div>
