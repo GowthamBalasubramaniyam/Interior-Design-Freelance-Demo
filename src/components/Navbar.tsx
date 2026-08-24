@@ -38,7 +38,7 @@ export default function Navbar({ onConsult }: NavbarProps) {
         <nav className="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between">
           <a href="#home" className="group flex items-center gap-2.5" aria-label="AG Interior home">
             <span className="font-display text-2xl font-semibold tracking-tight text-ivory-50">
-              AG<span className="text-gold-400">.</span>
+              Fine Oak<span className="text-gold-400">.</span>
             </span>
             <span className="hidden sm:inline text-[10px] tracking-widest uppercase text-ivory-200/70 font-medium border-l border-ivory-200/20 pl-2.5">
               Interior
