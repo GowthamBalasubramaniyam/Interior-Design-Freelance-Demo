@@ -4,7 +4,7 @@ import { useSettings } from '@/lib/settings';
 export default function FloatingWhatsApp() {
   const { settings } = useSettings();
   const url = `https://wa.me/${settings.whatsapp}?text=${encodeURIComponent(
-    "Hello AG Interior, I'm interested in your interior design services. I'd like to know more."
+    "Hello Fine Oak, I'm interested in your interior design services. I'd like to know more."
   )}`;
 
   return (

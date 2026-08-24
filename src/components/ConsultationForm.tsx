@@ -91,7 +91,7 @@ export default function ConsultationForm({ open, onClose }: ConsultationFormProp
 
   const buildMessage = () => {
     const lines = [
-      'Hello AG Interior 👋',
+      'Hello Fine Oak 👋',
       '',
       "I'm interested in an interior design consultation.",
       '',
